@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pro Frontend Test</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <h2>Dashboard</h2>
+        <button id="addBtn">+ New Project</button>
+      </aside>
+
+      <main class="main">
+        <div class="header">
+          <h1>Projects</h1>
+          <div class="filters">
+            <button data-filter="all" class="active">All</button>
+            <button data-filter="active">Active</button>
+            <button data-filter="done">Done</button>
+          </div>
+        </div>
+
+        <div class="grid" id="grid"></div>
+      </main>
+    </div>
+
+    <!-- MODAL -->
+    <div class="modal" id="modal">
+      <div class="modal-box">
+        <h3>New Project</h3>
+        <input id="projectInput" placeholder="Project name" />
+        <button id="saveProject">Save</button>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
